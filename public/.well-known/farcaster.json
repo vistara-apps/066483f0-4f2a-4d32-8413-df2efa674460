@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "EcoStyle Match",
+    "subtitle": "Built with Zara",
+    "description": "EcoStyle Match is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://066483f04f2a4d328413df2efa674460-b3vk.vercel.app",
+    "splashImageUrl": "https://066483f04f2a4d328413df2efa674460-b3vk.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://066483f04f2a4d328413df2efa674460-b3vk.vercel.app/image.png",
+    "tagline": "EcoStyle Match",
+    "screenshotUrls": [
+      "https://066483f04f2a4d328413df2efa674460-b3vk.vercel.app/screenshot.png",
+      "https://066483f04f2a4d328413df2efa674460-b3vk.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://066483f04f2a4d328413df2efa674460-b3vk.vercel.app/api/webhook"
+  }
+}

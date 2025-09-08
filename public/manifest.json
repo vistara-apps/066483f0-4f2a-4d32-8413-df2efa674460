@@ -1,0 +1,14 @@
+{
+  "name": "EcoStyle Match",
+  "description": "EcoStyle Match is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://066483f0-4f2a-4d32-8413-df2efa674460.vercel.app",
+  "properties": {
+    "app": {
+      "name": "EcoStyle Match",
+      "description": "EcoStyle Match is a Base Mini App built with Zara.",
+      "url": "https://066483f0-4f2a-4d32-8413-df2efa674460.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
